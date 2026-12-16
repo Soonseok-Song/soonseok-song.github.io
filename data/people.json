@@ -100,6 +100,13 @@
       "photo": "lee-seeyoung.jpg",
       "topic": "Ship resistance",
       "papers": { "first": 0, "co": 0 }
+    },
+    {
+      "name_en": "Min Jun Seo",
+      "name_ko": "서민준",
+      "photo": "seo-minjun.jpg",
+      "topic": "",
+      "papers": { "first": 0, "co": 0 }
     }
   ],
 
