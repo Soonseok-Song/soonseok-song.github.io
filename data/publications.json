@@ -14,6 +14,17 @@
     },
     {
       "year": 2026,
+      "authors": "Yun, H., Song, S., & Park, M. S.",
+      "title": "저유속 해상교량 지점을 위한 수평축 조류터빈 블레이드 최적 설계 (Optimal blade design of a horizontal-axis tidal turbine for a low-velocity sea-crossing bridge site)",
+      "venue": "Journal of the Korean Society for Marine Environment & Energy",
+      "detail": "29(4): 387–402",
+      "doi": "10.7846/jkosmee.2026.29.4.387",
+      "scopes": [
+        "tidal"
+      ]
+    },
+    {
+      "year": 2026,
       "authors": "Yun, H.-S., Kim, S., Song, S., Jeon, J.-Y., Lee, J.-M., Oh, J.-H., Han, J.-S., & Jung, D.",
       "title": "Numerical verification, contact-parameter calibration, and parametric assessment of Araon ice resistance in ice-floe conditions using CFD–DEM",
       "venue": "Ocean Engineering",
